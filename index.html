@@ -167,6 +167,9 @@ p,dd,.abb span,.cut span{text-wrap:pretty}h1,h2,.say{text-wrap:balance}
 nav a{white-space:nowrap}@media(max-width:1180px){.who .tel{font-size:27px}}@media(min-width:1081px) and (max-width:1300px){.abb{column-gap:28px}.abb b{font-size:48px}}@media(min-width:861px) and (max-width:1000px){.who .tel{font-size:23px}.head{gap:20px}nav{gap:18px}}
 @media(max-width:860px){.head{gap:6px}.who .tel{font-size:30px}}@media(max-width:350px){.logo b{font-size:19px}.call{padding:0 10px;font-size:14px}.lang{min-width:40px}.logo b{letter-spacing:.04em}.who .tel{font-size:26px}}
 
+/* председатель */
+.lead-by{background:var(--deep);color:#f1f4f2;padding:clamp(76px,8.4vw,130px) var(--pad);display:grid;grid-template-columns:1.4fr 1fr;gap:44px 7vw}.lead-by .since{margin-bottom:14px}.lead-by .deg{margin-top:26px;font-size:19px;line-height:1.5;max-width:26em}.lead-by dd{color:#dfe8e6}.lead-by .years div{border-color:#ffffff40}
+@media(max-width:1080px){.lead-by{grid-template-columns:1fr}}@media(max-width:860px){.lead-by .deg{font-size:17px}}
 /* после разбора: указатель услуг, единые размеры, ровные отступы */
 .lead p,.cut span{font-size:19px}.cut b{font-size:clamp(35px,4.2vw,64px)}.years dt{font-size:clamp(37px,4.2vw,64px)}.abb b{font-size:clamp(33px,4.2vw,60px)}
 .idx{display:grid;grid-template-columns:1.4fr 1fr;gap:24px 7vw;padding:0 var(--pad) clamp(68px,8vw,120px)}.idx a{display:flex;align-items:center;min-height:58px;padding:10px 0;border-bottom:1px solid var(--hair);font:400 clamp(23px,2.1vw,30px)/1.2 var(--serif);text-decoration:none;transition:color .3s,padding .4s var(--ease)}.idx li:first-child a{border-top:1px solid var(--hair)}
@@ -183,7 +186,7 @@ nav a{white-space:nowrap}@media(max-width:1180px){.who .tel{font-size:27px}}@med
 <body>
 <a class="skip" href="#services">К услугам</a>
 <header class="head" id="head">
-  <a class="logo" href="#top"><b>МАНЭБ</b><span>Екатеринбургское отделение</span></a>
+  <a class="logo" href="#top"><b>МАНЭБ</b><span>Свердловское отделение</span></a>
   <nav id="nav"><a href="#about">Об отделении</a><a href="#services">Услуги</a><a href="#how">Как работаем</a><a href="#contacts">Контакты</a></nav>
   <a class="lang" href="en/" hreflang="en" lang="en" aria-label="EN, English version">EN</a>
   <button type="button" class="call" data-contact>Связаться</button>
@@ -198,7 +201,7 @@ nav a{white-space:nowrap}@media(max-width:1180px){.who .tel{font-size:27px}}@med
 </section>
 <section class="about" id="about">
   <p class="say rv">Общественная организация, объединяющая учёных и специалистов в области экологии, охраны окружающей среды и безопасности жизнедеятельности.</p>
-  <dl class="years rv"><div><dt>2000</dt><dd>Академия получает статус ассоциированного члена Департамента общественной информации ООН.</dd></div><div><dt>2003</dt><dd>7 апреля основано Свердловское региональное отделение МАНЭБ.</dd></div></dl>
+  <dl class="years rv"><div><dt>2000</dt><dd>Академия получает статус ассоциированного члена Департамента общественной информации ООН.</dd></div><div><dt>2003</dt><dd>7 апреля основано Свердловское региональное отделение МАНЭБ.</dd></div><div><dt>2026</dt><dd>Вместе с&nbsp;Институтом экономики УрО РАН отделение проводит XIV Международную конференцию «Эколого-экономическая безопасность регионов».</dd></div></dl>
 </section>
 <section class="services" id="services">
   <div class="idx rv"><h2>Услуги и экспертизы</h2><ul><li><a href="#env">Исследования окружающей среды</a></li><li><a href="#projects">Проектные работы</a></li><li><a href="#science">Научно-исследовательские работы</a></li><li><a href="#economy">Экономические исследования</a></li><li><a href="#court">Судебная экспертиза</a></li></ul></div>
@@ -228,6 +231,10 @@ nav a{white-space:nowrap}@media(max-width:1180px){.who .tel{font-size:27px}}@med
   <div class="htop rv"><h2>Как проходит работа</h2><p>Выезжаем в любой регион</p></div>
   <ol class="steps rv"><li><b aria-hidden="true">1</b><h3>Договор</h3><p>Обсуждаем задачу и&nbsp;сроки, подписываем договор.</p></li><li><b aria-hidden="true">2</b><h3>Выезд и пробы</h3><p>Приезжаем на&nbsp;объект, осматриваем его и&nbsp;отбираем пробы.</p></li><li><b aria-hidden="true">3</b><h3>Исследования</h3><p>Пробы изучают лаборатории, с&nbsp;которыми мы работаем.</p></li><li><b aria-hidden="true">4</b><h3>Заключение</h3><p>Готовим заключение и&nbsp;отчёт.</p></li></ol>
   <button type="button" class="btn" data-contact>Обсудить задачу</button>
+</section>
+<section class="lead-by" id="chairman">
+  <div class="rv"><p class="since">Председатель отделения с&nbsp;2007&nbsp;года</p><h2 class="head-of">Семячков Александр Иванович</h2><p class="deg">Доктор геолого-минералогических наук, профессор, академик МАНЭБ.</p></div>
+  <dl class="years rv"><div><dt>120+</dt><dd>Автор и&nbsp;соавтор более 120&nbsp;опубликованных работ.</dd></div><div><dt>2007</dt><dd>Возглавил Центр природопользования в&nbsp;Институте экономики УрО РАН.</dd></div><div><dt>2010</dt><dd>Основал кафедру геоэкологии в&nbsp;Уральском государственном горном университете.</dd></div></dl>
 </section>
 <section class="reviews" id="reviews" hidden>
   <h2>Отзывы клиентов</h2>
