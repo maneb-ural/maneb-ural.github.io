@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://maneb-ural.github.io/sitemap.xml
