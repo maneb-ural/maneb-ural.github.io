@@ -167,6 +167,9 @@ p,dd,.abb span,.cut span{text-wrap:pretty}h1,h2,.say{text-wrap:balance}
 nav a{white-space:nowrap}@media(max-width:1180px){.who .tel{font-size:27px}}@media(min-width:1081px) and (max-width:1300px){.abb{column-gap:28px}.abb b{font-size:48px}}@media(min-width:861px) and (max-width:1000px){.who .tel{font-size:23px}.head{gap:20px}nav{gap:18px}}
 @media(max-width:860px){.head{gap:6px}.who .tel{font-size:30px}}@media(max-width:350px){.logo b{font-size:19px}.call{padding:0 10px;font-size:14px}.lang{min-width:40px}.logo b{letter-spacing:.04em}.who .tel{font-size:26px}}
 
+/* лицензия */
+.lic{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:18px 48px;align-items:start;padding:clamp(48px,5.4vw,84px) var(--pad);background:var(--mist)}.lic h2{font-size:clamp(28px,3.1vw,46px);line-height:1.1}.lic b{font-weight:600;white-space:nowrap}.lic p+p{margin-top:12px}
+@media(max-width:860px){.lic{grid-template-columns:1fr}}
 /* председатель */
 .lead-by{background:var(--deep);color:#f1f4f2;padding:clamp(76px,8.4vw,130px) var(--pad);display:grid;grid-template-columns:1.4fr 1fr;gap:44px 7vw}.lead-by .since{margin-bottom:14px}.lead-by .deg{margin-top:26px;font-size:19px;line-height:1.5;max-width:26em}.lead-by dd{color:#dfe8e6}.lead-by .years div{border-color:#ffffff40}
 @media(max-width:1080px){.lead-by{grid-template-columns:1fr}}@media(max-width:860px){.lead-by .deg{font-size:17px}}
@@ -207,6 +210,10 @@ nav a{white-space:nowrap}@media(max-width:1180px){.who .tel{font-size:27px}}@med
   <div class="idx rv"><h2>Услуги и экспертизы</h2><ul><li><a href="#env">Исследования окружающей среды</a></li><li><a href="#projects">Проектные работы</a></li><li><a href="#science">Научно-исследовательские работы</a></li><li><a href="#economy">Экономические исследования</a></li><li><a href="#court">Судебная экспертиза</a></li></ul></div>
   <div class="sh rv" id="env"><h2>Исследования окружающей среды</h2><button type="button" class="btn" data-contact>Обсудить задачу</button></div>
   <ul class="cut"><li style="--c:#c4d4d4;--t:#14231f"><b>Воздух</b><span>Уровень загрязнения атмосферного воздуха</span></li><li style="--c:#8fb0a4;--t:#14231f"><svg viewBox="0 0 1440 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 28V14C180 2 330 22 560 12S980 4 1440 16V28Z"/></svg><b>Биообъекты</b><span>Состояние биологических объектов</span></li><li style="--c:#24545c"><svg viewBox="0 0 1440 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 28V8c200 14 420 10 640 2s520-2 800 8v10Z"/></svg><b>Вода</b><span>Загрязнение природных и сточных вод</span></li><li style="--c:#4d5340"><svg viewBox="0 0 1440 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 28V18C240 6 460 4 700 14s480 12 740-6V28Z"/></svg><b>Донные отложения</b><span>Химический состав донных отложений</span></li><li style="--c:#4a3527"><svg viewBox="0 0 1440 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 28V10c160 10 380 12 620 4s560-8 820 4v10Z"/></svg><b>Почва</b><span>Химическое загрязнение почв</span></li><li style="--c:#241c18"><svg viewBox="0 0 1440 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 28V16C300 20 500 4 820 8s420 14 620 2V28Z"/></svg><b>Отходы</b><span>Состав отходов производства</span></li></ul>
+</section>
+<section class="lic" id="license">
+  <h2 class="rv">Лицензия Росгидромета</h2>
+  <div class="rv"><p>Наблюдения за химическим загрязнением воздуха, почв и&nbsp;водных объектов.</p><p><b>№&nbsp;Л039-00117-77/00642260</b><br>Выдана 3&nbsp;марта 2023&nbsp;года</p><a class="link" href="https://ufo.meteorf.gov.ru/deyatelnost/liczenzirovanie/vyipiski-iz-glavnogo-reestra-liczenzij-rosgidrometa-na-osushhestvlenie-deyatelnosti-v-oblasti-gidrometeorologii-i-smezhnyix-s-nej-oblastyax.html" target="_blank" rel="noopener">Проверить в&nbsp;реестре</a></div>
 </section>
 <section class="proj" id="projects">
   <h2 class="rv">Проектные работы</h2>
