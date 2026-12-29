@@ -189,6 +189,9 @@ nav a{white-space:nowrap}@media(max-width:1180px){.who .tel{font-size:27px}}@med
 @media(max-width:1080px){.more .svc{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}}
 @media(max-width:860px){.lead p,.cut span{font-size:17px}.idx{grid-template-columns:1fr}.sh .btn{display:none}.more .svc{padding:0}.cut li:first-child{padding-top:28px}.proj{scroll-margin-top:-30px}.sh{scroll-margin-top:30px}}
 @media(max-width:350px){.abb b{font-size:27px}}
+
+.tip{position:fixed;left:50%;bottom:24px;z-index:50;width:max-content;max-width:min(520px,calc(100vw - 32px));padding:16px 22px;border-radius:12px;background:var(--night);color:#fff;font-size:16px;line-height:1.5;overflow-wrap:anywhere;transform:translateX(-50%);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.tip.on{opacity:1;visibility:visible}
 </style>
 </head>
 <body>
@@ -331,6 +334,23 @@ $('close').addEventListener('click', () => dialog.close());
 dialog.addEventListener('click', e => {
     const b = dialog.getBoundingClientRect();
     if (e.target === dialog && (e.clientX < b.left || e.clientX > b.right || e.clientY < b.top || e.clientY > b.bottom)) dialog.close();
+});
+
+// === ПОДСКАЗКА ПОСЛЕ НАЖАТИЯ НА ПОЧТУ ===
+const tip = document.createElement('p');
+tip.className = 'tip'; tip.setAttribute('role', 'status');
+let tipTimer;
+document.addEventListener('click', async e => {
+    const link = e.target.closest('a[href^="mailto:"]');
+    if (!link) return;
+    const address = link.href.slice(7).split('?')[0];
+    let copied = true;
+    try { await navigator.clipboard.writeText(address); } catch { copied = false; }
+    (dialog.open ? dialog : document.body).append(tip);
+    tip.textContent = (copied ? '{a} copied. If no email window opened, paste the address into your mail.' : 'If no email window opened, write to us at {a}').replace('{a}', address);
+    tip.classList.add('on');
+    clearTimeout(tipTimer);
+    tipTimer = setTimeout(() => tip.classList.remove('on'), 9000);
 });
 
 // === МЕНЮ НА ТЕЛЕФОНЕ ===
